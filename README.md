@@ -10,7 +10,7 @@ Gera projetos em **Node.js (JavaScript e TypeScript)**, **Python/Flask**, **PHP*
 
 | Sistema | Arquivo | Situação |
 |---|---|---|
-| Windows 10/11 (64 bits) | [DevWebRAD-1.0.0-windows-x64.zip](release/windows/DevWebRAD-1.0.0-windows-x64.zip) | Versão 1.0.0 |
+| Windows 10/11 (64 bits) | [DevWebRAD-1.0.0-windows-x64.zip](https://github.com/eltpmoc/DevWebRAD/raw/refs/heads/main/release/windows/DevWebRAD-1.0.0-windows-x64.zip) | Versão 1.0.0 |
 | macOS | [release/macos](release/macos) | Em desenvolvimento |
 
 ## Instalar no Windows

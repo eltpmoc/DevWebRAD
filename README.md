@@ -27,7 +27,7 @@ Get-FileHash .\DevWebRAD-1.0.0-windows-x64.zip
 ## Instalar no macOS
 
 1. Baixe o `.dmg`, abra e arraste o **DevWebRAD** para a pasta **Applications** (Aplicativos).
-2. Abra o DevWebRAD. O programa ainda não é notarizado pela Apple, por isso o macOS bloqueia a primeira abertura: vá em **Ajustes do Sistema › Privacidade e Segurança** e clique em **Abrir Mesmo Assim**.
+2. Abra o DevWebRAD. O programa é assinado e notarizado pela Apple: na primeira vez, o macOS só avisa que ele veio da internet. Clique em **Abrir**.
 
 O aplicativo é para Mac com processador Intel. Em Mac com Apple Silicon ele depende do Rosetta e ainda não foi testado. No Mac, o Database Manager conecta a bancos SQLite, MariaDB/MySQL e PostgreSQL.
 
